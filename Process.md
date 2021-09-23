@@ -1,3 +1,5 @@
+TODO: optimize this.. this is taking **way** too long.
+
 ```sh
 # Remove all other branches to speed up process
 git checkout -b asys
