@@ -58,3 +58,5 @@ mv * .sub;
 mv .sub std        
 ' -- --all
 ```
+
+Hmm.. filtering of std content doesn't work with this solution, need to iterate
