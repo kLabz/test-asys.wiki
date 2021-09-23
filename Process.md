@@ -1,5 +1,7 @@
 ```sh
-# TODO: remove all other branches to speed up process
+# Remove all other branches to speed up process
+git checkout -b asys
+git branch | grep -v "asys" | xargs git branch -D
 
 # Remove everything except std
 rm -rf _build CONTRIBUTING.md dune* extra haxe* libs lib.sexp Make* opam plugins README.md src src* tests tmp.tmp
