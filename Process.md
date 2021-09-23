@@ -1,4 +1,6 @@
 ```sh
+# TODO: remove all other branches to speed up process
+
 # Remove everything except std
 rm -rf _build CONTRIBUTING.md dune* extra haxe* libs lib.sexp Make* opam plugins README.md src src* tests tmp.tmp
 git add .
