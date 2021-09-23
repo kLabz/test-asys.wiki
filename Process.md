@@ -26,8 +26,19 @@ mv .sub std
 
 # Remove parts of std we don't want to keep
 rm -rf std
-# TODO
-git checkout std/...
+git checkout std/asys/native/
+git checkout std/{eval,java,neko,php,python}/_std/asys/native
+git checkout std/haxe/Callback.hx std/haxe/NoData.hx
+git checkout std/haxe/io/BigBuffer.hx
+git checkout std/haxe/exceptions/{PosException.hx,NotSupportedException.hx}
+git checkout std/{cpp,cs,eval,hl,java,neko,python}/_std/sys/thread/Thread.hx
+git checkout std/php/Const.hx
+git checkout std/php/Global.hx
+git checkout std/php/_std/haxe/io/Bytes.hx
+git checkout std/python/lib/{Os.hx,Tempfile.hx,os/DirEntry.hx}
+git checkout std/sys/thread
+git add .
+git commit -m "Remove other files"
 
 # Second filter-branch
 git filter-branch -f --tag-name-filter cat --prune-empty --subdirectory-filter std HEAD
